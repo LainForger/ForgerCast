@@ -64,5 +64,4 @@ Aplikasi tidak memulai siaran TikTok. Preview biasa tidak menyimpan rekaman. Kli
 
 Jika memilih **Rekam**, aplikasi menyimpan layar penuh dan suara HP yang diizinkan Android ke MP4 di Videos\ForgerCast. Jalur audio khusus LIVE berhenti sementara selama merekam. Jangan berganti ke mode rekam saat sedang siaran.
 
-[Dokumentasi audio scrcpy](https://github.com/Genymobile/scrcpy/blob/master/doc/audio.md) · [Lisensi NAudio](NAudio-LICENSE.txt)
-
+[Dokumentasi audio scrcpy](https://github.com/Genymobile/scrcpy/blob/master/doc/audio.md) · [Lisensi NAudio](lisensi/NAudio-LICENSE.txt)
