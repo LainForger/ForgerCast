@@ -1,0 +1,83 @@
+FORGERCAST | LainForger
+
+ForgerCast menampilkan layar dan suara HP Android di laptop Windows 10/11 x64.
+Tidak perlu memasang APK untuk mode USB atau Wi-Fi biasa.
+
+CARA MEMULAI
+
+1. Ekstrak ZIP ini ke folder baru. Buka ForgerCast-Setup.msi dan pilih Pasang.
+2. Buka ForgerCast lewat Desktop atau menu Start.
+3. Pada sambutan awal, pilih Kabel USB atau Wi-Fi dan ikuti panduannya.
+4. Untuk USB, aktifkan Debugging USB lalu gunakan kabel data.
+5. Untuk Wi-Fi, gunakan jaringan pribadi yang sama dan aktifkan Debugging nirkabel.
+
+TRANSPARANSI JENDELA
+
+Klik Transparansi saat penyiapan awal atau ikon lapisan di sebelah tombol ?
+di panel utama. Pilih 0%, 15%, 30% atau 45%. Pilihan disimpan di laptop ini.
+Jika tulisan sulit dibaca, pilih Solid (0%). Jendela di belakang panel bisa
+terlihat saat berbagi desktop. Saat LIVE, pilih jendela tampilan HP saja.
+Transparansi panel tidak mengubah rekaman HP atau kode QR.
+
+KUALITAS GAMBAR PREVIEW
+
+Sebelum menampilkan HP, pilih resolusi dan batas FPS di Kualitas gambar.
+480p, 720p dan 1080p membatasi sisi pendek sesuai rasio layar aktif HP.
+Pada HP 2400 x 1080, 1080p bisa mencapai 2400 x 1080 saat mendatar.
+Asli HP tidak memberi batas resolusi tambahan. Resolusi dan FPS nyata
+bergantung pada HP, game dan koneksi. Jika HP menolak resolusi yang dipilih,
+ForgerCast mencoba ukuran lebih kecil secara otomatis. Periksa ukuran yang
+diterima di samping angka FPS. Jika tersendat, coba 720p atau 30 FPS.
+Profil lama tersedia di menu resolusi. Memilih profil lama juga memilih
+FPS bawaannya. Batas FPS bisa diubah lagi sebelum menampilkan layar.
+USB dan Wi-Fi punya pilihan terpisah selama panel terbuka.
+Saat merekam, resolusi dan FPS mengikuti menu Rekam.
+
+REKAM GAME
+
+1. Hubungkan HP dan buka game dalam posisi mendatar sebelum merekam.
+2. Klik Rekam. Pilihan awalnya Layar penuh dan 60 FPS.
+   Biarkan HP tetap mendatar sampai selesai karena mode 60 FPS tidak
+   mengunci rotasi. Jika HP terasa berat,
+   coba 720p dan 60 FPS. Mode 30 FPS tetap mengunci orientasi awal.
+3. Klik Mulai rekam. Saat preview sudah aktif, jendelanya dibuka ulang.
+4. Klik Simpan untuk kembali ke preview biasa atau Hentikan dan simpan
+   untuk menutup preview. Buka ikon folder untuk melihat MP4 di
+   Videos\ForgerCast. Tunggu proses penyimpanan sebelum menutup paksa.
+
+Preview rekaman memakai buffer 67 ms di Wi-Fi dan 34 ms di USB agar
+perubahan kecil waktu pengiriman tidak langsung membuat gambar tersendat.
+Angka FPS di panel menunjukkan kecepatan preview saat itu.
+
+Layar penuh mengikuti rasio dan ukuran gambar dari HP dengan sisi panjang
+maksimal 1920 px. Pada HP 20:9, hasil mendatar bisa berukuran 1920 x 864.
+Seluruh gambar disimpan tanpa menambah bilah hitam atau memotong tepi.
+Pemutar di layar dengan rasio berbeda masih bisa menampilkan ruang kosong.
+
+Pilihan 1080p dan 720p menyesuaikan sisi pendek sambil menjaga rasio HP.
+Pada HP 20:9, hasil 1080p mendatar berukuran 2400 x 1080. Pembesaran di
+laptop tidak menambah detail dari sumber.
+
+Untuk Layar penuh, 1080p, dan 720p, tunggu hingga tombol Memproses kembali
+menjadi Rekam. Sisakan ruang untuk file asli dan hasil sementara.
+Ketiga pilihan ini menggunakan 30 atau 60 FPS tetap. Jika HP mengirim
+lebih sedikit frame, beberapa frame akan diulang agar durasi dan tempo
+permainan tetap sama. Opsi px dan Asli HP mempertahankan FPS sumber.
+
+Rekaman mencakup seluruh layar HP, termasuk notifikasi. Suara mengikuti
+izin audio Android. Mikrofon dan suara desktop tidak ditambahkan.
+Volume laptop tidak mengubah audio MP4. Jika game senyap, coba Laptop saja.
+Jalur audio khusus LIVE berhenti selama merekam.
+
+MODE PRIVASI
+
+Mode Privasi sedang disembunyikan karena preview masih memiliki delay.
+Mode layar biasa tetap aktif dan sudah diuji untuk USB, Wi-Fi, audio, dan QR.
+
+UNTUK TIKTOK LIVE
+
+Tambahkan tangkapan jendela Layar HP di TikTok LIVE Studio.
+Uji gambar dan meter suara sebelum mulai siaran.
+Gunakan satu sumber audio game agar tidak bergema.
+
+Dibuat oleh LainForger

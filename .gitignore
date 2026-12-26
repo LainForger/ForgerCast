@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/Panduan.txt
+!/Panduan-LIVE.md
+!/ForgerCast.png
+!/lisensi/
+!/lisensi/Engine/
+!/lisensi/Engine/LICENSE.txt
+!/lisensi/Komponen.txt
+!/lisensi/GPL-3.0.txt
+!/lisensi/NAudio-LICENSE.txt
+!/lisensi/QRCoder-LICENSE.txt

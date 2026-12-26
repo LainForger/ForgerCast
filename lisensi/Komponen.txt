@@ -1,0 +1,31 @@
+FORGERCAST 1.0.6  |  LainForger
+
+Komponen pihak ketiga
+
+scrcpy 5.2 untuk Windows x64, Genymobile dan kontributor
+Apache License 2.0, salinan di Engine\LICENSE.txt
+https://github.com/Genymobile/scrcpy/releases/tag/v5.2
+https://github.com/Genymobile/scrcpy/tree/v5.2
+Mesin tampilan menyertakan ADB, libusb, SDL3 dan pustaka FFmpeg
+dari paket Windows scrcpy. Lisensi masing-masing tetap berlaku.
+https://android.googlesource.com/platform/packages/modules/adb/
+https://github.com/libusb/libusb
+https://github.com/libsdl-org/SDL
+https://ffmpeg.org/
+
+FFmpeg 9.0.2 essentials, build Windows oleh Gyan Doshi
+Copyright (c) 2000-2026 the FFmpeg developers
+Tools\ffmpeg-9.0.2.exe disertakan tanpa perubahan dari imageio-ffmpeg
+0.8.2 dan dijalankan sebagai proses terpisah untuk memproses rekaman.
+GNU General Public License v3 atau lebih baru, lihat GPL-3.0.txt
+https://www.gyan.dev/ffmpeg/builds/
+https://github.com/FFmpeg/FFmpeg/tree/n9.0.2
+https://github.com/gyan-dev/ffmpeg-builds
+https://pypi.org/project/imageio-ffmpeg/0.8.2/
+FFmpeg disediakan tanpa jaminan. Jalankan ffmpeg-9.0.2.exe -buildconf
+untuk melihat opsi kompilasi dan -L untuk keterangan lisensi.
+
+NAudio 2.2.1, Mark Heath, MIT, lihat NAudio-LICENSE.txt
+https://github.com/naudio/NAudio
+QRCoder 1.6.0, Raffael Herrmann dan kontributor, MIT, lihat QRCoder-LICENSE.txt
+https://github.com/codebude/QRCoder
