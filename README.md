@@ -3,7 +3,7 @@
 Tampilkan layar Android di Windows, dengarkan suara game, dan rekam permainan ke MP4. Hubungkan HP lewat kabel USB atau Wi-Fi tanpa memasang APK tambahan untuk kedua mode ini.
 
 **[Unduh ForgerCast 1.0.6 untuk Windows x64 · ZIP 51 MB](https://github.com/LainForger/ForgerCast/releases/download/v1.0.6/ForgerCast-LainForger-1.0.6-Windows-x64.zip)**  
-[Catatan rilis](https://github.com/LainForger/ForgerCast/releases/tag/v1.0.6) · [Panduan penggunaan](Panduan.txt) · [Wi-Fi, audio dan TikTok LIVE Studio](Panduan-LIVE.md)
+[Catatan rilis](https://github.com/LainForger/ForgerCast/releases/tag/v1.0.6) · [Panduan penggunaan](Panduan.txt) · [Panduan Wi-Fi dan audio](Panduan-LIVE.md)
 
 ![Panel ForgerCast dengan pilihan USB, Wi-Fi, resolusi, suara game dan rekaman](ForgerCast.png)
 

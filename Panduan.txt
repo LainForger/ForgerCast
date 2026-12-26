@@ -74,9 +74,9 @@ MODE PRIVASI
 Mode Privasi sedang disembunyikan karena preview masih memiliki delay.
 Mode layar biasa tetap aktif dan sudah diuji untuk USB, Wi-Fi, audio, dan QR.
 
-UNTUK TIKTOK LIVE
+UNTUK SIARAN LANGSUNG
 
-Tambahkan tangkapan jendela Layar HP di TikTok LIVE Studio.
+Tambahkan tangkapan jendela Layar HP di aplikasi siaran.
 Uji gambar dan meter suara sebelum mulai siaran.
 Gunakan satu sumber audio game agar tidak bergema.
 

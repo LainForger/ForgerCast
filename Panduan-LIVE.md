@@ -18,10 +18,10 @@ Jika jaringan menghalangi penemuan HP, gunakan opsi manual. Di HP pilih **Pasang
 ## Mulai menampilkan layar
 
 1. Untuk USB, sambungkan kabel data dan izinkan Debugging USB. Untuk Wi-Fi, ikuti langkah di atas.
-2. Klik **Tampilkan layar HP**. Untuk pindah koneksi, klik tombol tujuan lalu konfirmasi dengan **Pakai Wi-Fi** atau **Pakai USB**. Pilih **Batal**, tekan **Esc**, atau tutup dialog untuk mempertahankan koneksi sekarang. Setelah konfirmasi, aplikasi memeriksa sambungan sebelum memulai ulang gambar dan suara sebentar. Tunggu sampai **ANDROID / WI-FI** dan **Layar terhubung** muncul sebelum mencabut kabel. Periksa ulang tangkapan jendela TikTok setelah pindah.
-3. Di TikTok LIVE Studio, gunakan sumber video **Layar HP** dari `scrcpy.exe`. Pastikan gambar game muncul di pratinjau.
-4. Biarkan keluaran utama Windows di headset atau speaker fisik. Di mixer TikTok, ikuti nama perangkat di bagian **Keluaran audio game**. Pilih **Steam Streaming Speakers** jika tersedia. Jika panel memakai speaker atau headset utama Windows, tangkap perangkat tersebut sebagai audio desktop.
-5. Putar efek suara game. Pastikan meter aplikasi dan meter speaker TikTok sama-sama bergerak. Suara desktop lain bisa ikut terdengar jika kamu menangkap speaker biasa.
+2. Klik **Tampilkan layar HP**. Untuk pindah koneksi, klik tombol tujuan lalu konfirmasi dengan **Pakai Wi-Fi** atau **Pakai USB**. Pilih **Batal**, tekan **Esc**, atau tutup dialog untuk mempertahankan koneksi sekarang. Setelah konfirmasi, aplikasi memeriksa sambungan sebelum memulai ulang gambar dan suara sebentar. Tunggu sampai **ANDROID / WI-FI** dan **Layar terhubung** muncul sebelum mencabut kabel. Periksa ulang tangkapan jendela di aplikasi siaran setelah pindah.
+3. Di aplikasi siaran, gunakan sumber video **Layar HP** dari `scrcpy.exe`. Pastikan gambar game muncul di pratinjau.
+4. Biarkan keluaran utama Windows di headset atau speaker fisik. Di mixer aplikasi siaran, ikuti nama perangkat di bagian **Keluaran audio game**. Pilih **Steam Streaming Speakers** jika tersedia. Jika panel memakai speaker atau headset utama Windows, tangkap perangkat tersebut sebagai audio desktop.
+5. Putar efek suara game. Pastikan meter aplikasi dan meter audio di aplikasi siaran sama-sama bergerak. Suara desktop lain bisa ikut terdengar jika kamu menangkap speaker biasa.
 
 ## Membuka pengaturan Wi-Fi lagi
 
@@ -42,7 +42,7 @@ Setelah memilih **Lupakan** di HP, buka **Atur Wi-Fi** dan pindai QR baru. Tungg
 
 ## Pilih tempat mendengar
 
-| Saya dengar di | HP | Laptop | Jalur Steam untuk TikTok |
+| Saya dengar di | HP | Laptop | Jalur Steam untuk siaran |
 |---|---|---|---|
 | HP saja | Ya | Tidak | Aktif |
 | Laptop saja | Tidak | Ya | Aktif |
@@ -54,13 +54,13 @@ Tabel berlaku jika jalur Steam aktif dan game mengizinkan penangkapan audio. Den
 
 **Buffer audio** menunjukkan cadangan suara yang ditargetkan aplikasi. Saat paket terlambat, aplikasi bisa menambah cadangan ini sehingga suara di laptop sedikit lebih lambat. Angka **Terisi ulang** menunjukkan berapa kali jalur yang paling sering kekurangan data sempat mengisi ulang sejak dibuka. Arahkan kursor ke angka itu untuk melihat rincian laptop dan LIVE. Jika hitungannya terus naik saat bermain, coba USB. Peralihan akan menghentikan gambar dan suara sebentar.
 
-- **Meter aplikasi bergerak, TikTok diam** — cek perangkat speaker di TikTok dan pastikan sumber itu tidak dibisukan. Gunakan hanya satu sumber audio game untuk menghindari suara ganda. Mikrofon untuk bicara bisa dipakai terpisah.
+- **Meter ForgerCast bergerak, tetapi siaran senyap** — cek perangkat audio di aplikasi siaran dan pastikan sumber itu tidak dibisukan. Gunakan hanya satu sumber audio game untuk menghindari suara ganda. Mikrofon untuk bicara bisa dipakai terpisah.
 - **Meter aplikasi diam saat game berbunyi** — coba **Laptop saja**. Beberapa aplikasi Android membatasi penyalinan audio. Mode ini juga dapat meneruskan bunyi notifikasi HP.
-- **Suara bergema** — jika mendengar suara HP dan laptop bersamaan, pilih **HP saja** untuk mendengar langsung dari HP dengan jalur Steam tetap aktif. Pilih **Laptop saja** jika ingin mendengar melalui headset di laptop. Pastikan TikTok menangkap suara game hanya sekali.
-- **Perangkat Steam tidak tersedia** — jika panel menampilkan CABLE Output, pilih input tersebut di mixer TikTok. Tanpa perangkat virtual, pilih **HP dan laptop** pada Android 13 ke atas atau **Laptop saja** pada Android 11 ke atas dan tangkap speaker utama. Mode **HP saja** memerlukan perangkat virtual untuk mengirim suara ke LIVE.
+- **Suara bergema** — jika mendengar suara HP dan laptop bersamaan, pilih **HP saja** untuk mendengar langsung dari HP dengan jalur Steam tetap aktif. Pilih **Laptop saja** jika ingin mendengar melalui headset di laptop. Pastikan aplikasi siaran menangkap suara game hanya sekali.
+- **Perangkat Steam tidak tersedia** — jika panel menampilkan CABLE Output, pilih input tersebut di mixer aplikasi siaran. Tanpa perangkat virtual, pilih **HP dan laptop** pada Android 13 ke atas atau **Laptop saja** pada Android 11 ke atas dan tangkap speaker utama. Mode **HP saja** memerlukan perangkat virtual untuk mengirim suara ke LIVE.
 - **Privasi** — semua tampilan HP dapat terlihat di pratinjau dan audio aplikasi lain dapat ikut terdengar. Tutup aplikasi pribadi dan aktifkan Jangan Ganggu sebelum bersiaran.
 
-Aplikasi tidak memulai siaran TikTok. Preview biasa tidak menyimpan rekaman. Klik **Hentikan tampilan** untuk menghentikan gambar dan suara.
+ForgerCast tidak memulai siaran secara otomatis. Preview biasa tidak menyimpan rekaman. Klik **Hentikan tampilan** untuk menghentikan gambar dan suara.
 
 Jika memilih **Rekam**, aplikasi menyimpan layar penuh dan suara HP yang diizinkan Android ke MP4 di Videos\ForgerCast. Jalur audio khusus LIVE berhenti sementara selama merekam. Jangan berganti ke mode rekam saat sedang siaran.
 
